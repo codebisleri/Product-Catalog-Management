@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProCatalog | Premium Product Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="glass-bg"></div>
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-cube"></i>
+                <h1>ProCatalog</h1>
+            </div>
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search products, brands, categories...">
+            </div>
+            <div class="user-profile">
+                <button class="btn-primary" onclick="window.location.reload()">Explore</button>
+            </div>
+        </header>
+
+        <main>
+            <aside class="sidebar">
+                <section>
+                    <h3>Categories</h3>
+                    <ul id="categoryList">
+                        <li class="active" data-category="">All Products</li>
+                        <li data-category="Electronics">Electronics</li>
+                        <li data-category="Footwear">Footwear</li>
+                        <li data-category="Apparel">Apparel</li>
+                        <li data-category="Accessories">Accessories</li>
+                    </ul>
+                </section>
+                <div class="promo-card">
+                    <h4>New Arrivals</h4>
+                    <p>Check out the latest tech gadgets in our store.</p>
+                </div>
+            </aside>
+
+            <section class="content">
+                <div class="content-header">
+                    <h2 id="currentCategory">All Products</h2>
+                    <div class="sort-controls">
+                        <span>Sort by:</span>
+                        <select id="sortBy">
+                            <option value="createdAt">Newest</option>
+                            <option value="price">Price</option>
+                            <option value="name">Name</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="product-grid" id="productGrid">
+                    <!-- Products will be loaded here -->
+                    <div class="loader"></div>
+                </div>
+
+                <div class="pagination">
+                    <button id="prevBtn" disabled><i class="fas fa-chevron-left"></i> Previous</button>
+                    <span id="pageInfo">Page 1 of 1</span>
+                    <button id="nextBtn">Next <i class="fas fa-chevron-right"></i></button>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 ProCatalog Management API Demo. Premium UI Experience.</p>
+        </footer>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

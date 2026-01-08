@@ -1,0 +1,24 @@
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ???? prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ???? encrypt with Dotenvx: https://dotenvx.com
+Server running in undefined mode on port 5000
+node : Error: The `uri` 
+parameter to `openUri()` 
+must be a string, got 
+"undefined". Make sure the 
+first parameter to 
+`mongoose.connect()` or `mon
+goose.createConnection()` 
+is a string.
+At line:1 char:1
++ node src/server.js 2>&1 | 
+Out-File -FilePath 
+final_test.log -Encoding ...
++ ~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          
+    : NotSpecified: (Error  
+  : The `uri...)` is a st   
+ ring.:String) [], Remot    
+eException
+    + FullyQualifiedErrorId 
+    : NativeCommandError
+ 

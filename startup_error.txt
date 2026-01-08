@@ -1,0 +1,24 @@
+﻿[dotenv@17.2.3] injecting env (0) from .env -- tip: ΓÜÖ∩╕Å  specify custom .env file path with { path: '/custom/path/.env' }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ≡ƒæÑ sync secrets across teammates & machines: https://dotenvx.com/ops
+Server running in undefined mode on port 5000
+node : Error: The `uri` 
+parameter to `openUri()` 
+must be a string, got 
+"undefined". Make sure the 
+first parameter to 
+`mongoose.connect()` or `mon
+goose.createConnection()` 
+is a string.
+At line:1 char:1
++ node src/server.js 2>&1 | 
+Out-File -FilePath 
+startup_error.txt -Encod ...
++ ~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          
+    : NotSpecified: (Error  
+  : The `uri...)` is a st   
+ ring.:String) [], Remot    
+eException
+    + FullyQualifiedErrorId 
+    : NativeCommandError
+ 
